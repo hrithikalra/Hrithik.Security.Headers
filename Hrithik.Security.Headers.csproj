@@ -1,0 +1,51 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<!-- Build -->
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<GenerateDocumentationFile>true</GenerateDocumentationFile>
+
+		<!-- NuGet -->
+		<PackageId>Hrithik.Security.Headers</PackageId>
+		<Version>1.0.0</Version>
+		<Authors>Hrithik Kalra</Authors>
+		<Company>MainLibProj</Company>
+		<Title>Hrithik.Security.Headers</Title>
+		<Description>
+			Strongly-typed, validated, and standardized handling of security-relevant
+			HTTP headers for ASP.NET Core applications.
+			Designed for fintech, banking, microservices, and zero-trust architectures.
+		</Description>
+
+		<PackageTags>
+			security; headers; http-headers; api-security; correlation-id;
+			idempotency; multi-tenant; fintech; dotnet
+		</PackageTags>
+
+		<RepositoryUrl>https://github.com/hrithikalra/Hrithik.Security.Headers</RepositoryUrl>
+		<PackageProjectUrl>https://github.com/hrithikalra/Hrithik.Security.Headers</PackageProjectUrl>
+		<PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
+
+		<!-- README -->
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+
+		<!-- Quality -->
+		<TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Include="LICENSE.txt" Pack="true" PackagePath="\" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="README.md" Pack="true" PackagePath="\" />
+	</ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.3.9" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.2" />
+  </ItemGroup>
+
+</Project>
